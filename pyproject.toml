@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dispatch-priority-engine"
+version = "0.1.0"
+
+description = "Rule-based emergency dispatch priority engine for intake analysis and escalation processing."
+
+readme = "README.md"
+
+requires-python = ">=3.11"
+
+license = { text = "Educational and portfolio use" }
+
+authors = [
+    { name = "Aleksandar Brankovikj" }
+]
+
+keywords = [
+    "python",
+    "backend",
+    "dispatch",
+    "priority-engine",
+    "rule-engine",
+    "pytest",
+    "emergency-systems",
+    "qa",
+    "automation",
+    "koc"
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "License :: Other/Proprietary License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Software Development :: Testing",
+]
+
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Aleksandar2017/dispatch-priority-engine"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+addopts = [
+    "-v",
+]
+
+python_files = [
+    "test_*.py"
+]
+
+python_classes = [
+    "Test*"
+]
+
+python_functions = [
+    "test_*"
+]
